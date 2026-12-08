@@ -1,0 +1,14 @@
+site_name: AgentDo (AD9) — Local-First AI Tool Optimizer & Context Deck
+site_url: https://agentdo.readthedocs.io/
+site_description: Local-first Rust desktop optimizer for 22+ AI tools (Claude Code, Codex, Cline, Cursor, Cherry Studio, OpenClaw) with 1-second SHA-256 rollback, AI-Native Context Deck, CJK IME guardrails, and 2026 Offline AI Coding Wrapped.
+theme:
+  name: readthedocs
+nav:
+  - Overview (EN): index.md
+  - Claude Code & OpenClaw Rescue: claude-code-rescue.md
+  - 2026 Offline AI Coding Wrapped: wrapped-2026.md
+  - 日本語ガイド (JA): ja.md
+  - 한국어 가이드 (KO): ko.md
+  - 繁體中文指南 (ZH-TW): zh-tw.md
+  - Русское руководство (RU): ru.md
+  - Deutscher Leitfaden (DE): de.md
